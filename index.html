@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucía Montoya · Book</title>
+<meta name="claude:search" content="Book web de una modelo con maqueta editorial de campaña de moda: portada a sangre con el nombre partido a los lados del rostro y rótulos en las esquinas, banda de texto centrada, díptico, collage asimétrico de fotos numeradas, fotos a pantalla completa con frases repartidas, medidas en formato de créditos y tira de fotos. Fondo crema rosado, serif fina y rótulos en mayúsculas espaciadas.">
+<meta name="description" content="Lucía Montoya Tabares, modelo en Bogotá. Book, medidas y contacto.">
+<meta property="og:title" content="Lucía Montoya · Modelo">
+<meta property="og:image" content="img/highres-5.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Archivo:wdth,wght@100..125,300..600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  quiet luxury campaign, the way the Legado Caribe site is built (Edu asked for this system)
+   IDEA   a fashion campaign microsite: full-bleed plates, words spread across the photos, a scattered contact sheet, credits at the end
+   PICTURE Lucía's close-up portrait full-bleed, her name split left and right of her face, labels in the four corners
+   COLOUR blush cream paper, warm near-black ink, white type over photos; nothing else competes with the photos
+   TYPE   Instrument Serif (thin, high contrast, title case) + Archivo expanded in small spaced capitals for every label
+   LAYOUT bleed plate / centred text band / diptych / scattered grid / bleed plates with phrases / credits band / strip; phone stacks */
+:root{--paper:#F4ECE4;--ink:#221E1B;--mute:#6E645C;--rule:#221E1B22;--white:#FFFDF9;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 Archivo,system-ui,sans-serif;font-stretch:112%;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.cap{font-family:Archivo,sans-serif;font-stretch:125%;font-size:11px;letter-spacing:.24em;text-transform:uppercase;line-height:1.6;font-weight:400}
+.serif{font-family:"Instrument Serif",Didot,"Times New Roman",serif;font-weight:400;letter-spacing:-.01em}
+.zoom{all:unset;display:block;width:100%;box-sizing:border-box;cursor:zoom-in;position:relative}
+.zoom:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.zoom img{width:100%;height:100%;object-fit:cover}
+/* 1 portada a sangre */
+.hero{position:relative;height:min(100svh,880px);min-height:520px;color:var(--white);overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0006 0,#0000 22%,#0000 70%,#0007 100%)}
+.hero .corner{position:absolute;z-index:2}
+.tl{top:24px;left:max(3vw,16px);font-size:13px!important;font-weight:600}
+.tr{top:24px;right:max(3vw,16px);text-align:right}
+.bl{bottom:28px;left:max(3vw,16px)}
+.br{bottom:28px;right:max(3vw,16px);text-align:right}
+.bc{bottom:28px;left:50%;transform:translateX(-50%);text-align:center}
+.tl a,.bc a{text-decoration:none}
+.name{position:absolute;z-index:2;inset:0;display:flex;align-items:center;justify-content:space-between;padding:0 max(9vw,20px);margin:0;font-size:clamp(48px,7.4vw,112px);line-height:1;pointer-events:none}
+/* 2 banda de texto */
+.intro{display:grid;grid-template-columns:1fr minmax(0,380px) 1fr;align-items:center;gap:24px;padding:clamp(56px,8vw,110px) max(3vw,16px);border-bottom:1px solid var(--rule)}
+.intro .l{justify-self:center;font-size:20px}
+.intro .r{justify-self:center;font-size:20px}
+.intro p{margin:0;text-align:justify;text-align-last:center;hyphens:auto}
+/* 3 díptico */
+.dip{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);height:min(78vw,640px);color:var(--white)}
+.dip{overflow:hidden}
+.dip>.zoom{height:100%;min-height:0;overflow:hidden}
+.phrase{position:absolute;z-index:2;color:var(--white);text-shadow:0 1px 14px #0007;pointer-events:none}
+.dip .p1{right:16%;bottom:9%}
+.dip .p2{right:6%;bottom:9%}
+/* 4 collage asimétrico */
+.scatter{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(14px,2vw,28px);padding:clamp(28px,4vw,56px) max(3vw,16px) clamp(56px,8vw,110px)}
+.scatter figure{margin:0;position:relative}
+.scatter .num{position:absolute;font-size:10px;color:var(--mute);letter-spacing:.18em}
+.scatter .n-r{right:-6px;top:4px;transform:translateX(100%) rotate(90deg);transform-origin:left top}
+.scatter .n-b{right:0;bottom:-20px}
+.s1{grid-column:3 / span 4;grid-row:1}
+.s2{grid-column:8 / span 3;grid-row:1 / span 2;margin-top:12%}
+.s3{grid-column:1 / span 3;grid-row:2 / span 2;margin-top:-18%}
+.s4{grid-column:4 / span 3;grid-row:2;margin-top:8%}
+.s5{grid-column:11 / span 2;grid-row:2 / span 2;margin-top:40%}
+.s6{grid-column:5 / span 4;grid-row:3;margin-top:6%}
+.s7{grid-column:9 / span 2;grid-row:3;margin-top:30%}
+.s8{grid-column:2 / span 3;grid-row:4;margin-top:4%}
+.s9{grid-column:6 / span 3;grid-row:4;margin-top:22%}
+.s10{grid-column:10 / span 3;grid-row:4;margin-top:-6%}
+.scatter .zoom img{height:auto}
+/* 5 placas a sangre con frase */
+.plate{position:relative;color:var(--white)}
+.plate .zoom img{height:100%}
+.wide{height:min(56vw,760px)}
+.tall{height:min(108vw,1180px)}
+.across{position:absolute;z-index:2;left:0;right:0;top:50%;display:grid;grid-template-columns:repeat(3,1fr);padding:0 max(6vw,16px);text-align:center;pointer-events:none;text-shadow:0 1px 14px #0008}
+.across.top{top:clamp(20px,3.4vw,44px);grid-template-columns:18% 1fr auto}
+.across.top span:nth-child(2){text-align:left}
+.shade{position:absolute;inset:0 0 auto 0;height:34%;background:linear-gradient(180deg,#0008,#0000);pointer-events:none;z-index:1}
+.across span:first-child{text-align:left}.across span:last-child{text-align:right}
+.stack{position:absolute;z-index:2;inset:0;display:grid;grid-template-rows:1fr 1fr 1fr;justify-items:center;padding:clamp(28px,5vw,64px) 0;pointer-events:none;text-shadow:0 1px 14px #0008}
+.stack span:nth-child(1){align-self:start}.stack span:nth-child(2){align-self:center}.stack span:nth-child(3){align-self:end}
+/* 6 banda de datos y tira */
+.coords{display:flex;justify-content:space-between;gap:16px;padding:22px max(3vw,16px);border-bottom:1px solid var(--rule)}
+.strip{display:grid;grid-template-columns:1fr 1.5fr 1.5fr 1fr;gap:10px;padding:18px max(3vw,16px)}
+.strip .zoom{aspect-ratio:3/4}
+.strip .zoom:nth-child(2),.strip .zoom:nth-child(3){aspect-ratio:4/3;align-self:center}
+.strip .zoom:nth-child(2) img,.strip .zoom:nth-child(3) img{object-position:50% 14%}
+.credits{padding:clamp(44px,6vw,80px) max(3vw,16px);text-align:center}
+.mark{font-size:clamp(40px,5vw,64px);line-height:1;margin:0 0 28px}
+.cred{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 40px;margin:0 auto;max-width:1000px;text-align:left}
+.cred b{font-weight:600}
+.cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:40px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border:1px solid var(--ink);text-decoration:none}
+.btn:hover,.btn:focus-visible{background:var(--ink);color:var(--paper)}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.btn.solid:hover,.btn.solid:focus-visible{background:transparent;color:var(--ink)}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;padding:20px max(3vw,16px);border-top:1px solid var(--rule);color:var(--mute)}
+footer a{color:var(--ink)}
+/* visor */
+dialog{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100vh}
+dialog::backdrop{background:#15120FF2}
+.viewer{height:100%;display:grid;grid-template-columns:56px minmax(0,1fr) 56px;align-items:center;gap:8px;padding:16px}
+.viewer figure{margin:0;display:grid;justify-items:center;gap:12px;color:#F4ECE4}
+.viewer img{max-height:calc(100vh - 90px);width:auto;max-width:100%;object-fit:contain}
+.vbtn{width:48px;height:48px;border:1px solid #F4ECE466;background:transparent;color:#F4ECE4;font-size:18px;cursor:pointer}
+.vbtn:hover,.vbtn:focus-visible{background:#F4ECE4;color:#221E1B}
+.close{position:fixed;top:16px;right:16px}
+@media(prefers-reduced-motion:no-preference){.hero>img{animation:settle 2.4s ease-out both}@keyframes settle{from{transform:scale(1.06)}}}
+@media(max-width:800px){
+  .name{flex-direction:column;justify-content:space-between;padding:64px 20px 96px;font-size:clamp(46px,14vw,80px)}
+  .hero>img{object-position:38% 50%}
+  .tr,.bc{display:none}
+  .intro{grid-template-columns:1fr 1fr;padding-block:48px}
+  .intro p{grid-column:1 / -1;grid-row:1}
+  .intro .l{justify-self:start}.intro .r{justify-self:end}
+  .dip{grid-template-columns:1fr;height:auto}
+  .dip .zoom{height:auto;aspect-ratio:4/5}
+  .dip .zoom:last-child{aspect-ratio:3/2}
+  .dip .p1{right:auto;left:16px;top:auto;bottom:16px}.dip .p2{right:16px;top:auto;bottom:16px}
+  .scatter{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .scatter figure{grid-column:auto!important;grid-row:auto!important;margin-top:0!important}
+  .scatter figure:nth-child(even){margin-top:36px!important}
+  .scatter .n-r{transform:none;right:0;top:auto;bottom:-18px}
+  .wide{height:72vw}.tall{height:130vw}
+  .across{grid-template-columns:1fr;gap:10px;top:auto;bottom:24px;text-align:left}
+  .across.top{top:18px;bottom:auto}
+  .shade{height:55%}
+  .across span:last-child{text-align:left}
+  .coords{flex-direction:column}
+  .strip{grid-template-columns:1fr 1fr}
+  .strip .zoom,.strip .zoom:nth-child(2),.strip .zoom:nth-child(3){aspect-ratio:3/4}
+  .cred{grid-template-columns:1fr;justify-content:start;max-width:340px}
+  .viewer{grid-template-columns:minmax(0,1fr);padding:56px 8px 72px}
+  .viewer .prev,.viewer .next{position:fixed;bottom:14px}.viewer .prev{left:calc(50% - 56px)}.viewer .next{right:calc(50% - 56px)}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="img/highres-5.jpg" alt="Lucía sentada sobre un muro de madera bajo un techo de paja, chaqueta verde y jean">
+  <a class="corner cap tl" href="#book">Lucía Montoya</a>
+  <span class="corner cap tr">4.7110° N, 74.0721° W</span>
+  <h1 class="name serif"><span>Lucía</span><span>Montoya</span></h1>
+  <span class="corner cap bl">Editorial, moda<br>y comercial</span>
+  <a class="corner cap bc" href="https://www.instagram.com/lucia_montoya13/" target="_blank" rel="noopener">@lucia_montoya13</a>
+  <span class="corner cap br">Bogotá,<br>Colombia</span>
+</header>
+
+<main>
+<section class="intro" id="book">
+  <span class="l serif">Book</span>
+  <p class="cap">Lucía Montoya Tabares tiene 19 años y vive en Bogotá. Mide 1,76 m. Su book recorre tres registros: el retrato de belleza, el estudio con luz de color, abanico y seda, y los exteriores de una hacienda colonial. También es artista plástica: pinta, borda y estampa, y eso se nota en cómo habita cada imagen.</p>
+  <span class="r serif">2026</span>
+</section>
+
+<section class="dip" aria-label="Díptico">
+  <button class="zoom" type="button" data-i="0"><img src="img/highres-7.jpg" alt="Lucía de perfil con chaqueta verde"><span class="phrase cap p1">La mirada</span></button>
+  <button class="zoom" type="button" data-i="1"><img src="img/highres-27.jpg" alt="Retrato de Lucía con top de satín negro y perlas" style="object-position:50% 34%"><span class="phrase cap p2">Propia</span></button>
+</section>
+
+<section class="scatter" id="fotos" aria-label="Fotos del book"></section>
+
+<section class="plate wide">
+  <button class="zoom" type="button" data-i="12" style="height:100%"><img src="img/highres-18.jpg" alt="Lucía sentada en el borde de una fuente de piedra, blusa rosa de satín" style="object-position:50% 0%"></button>
+  <div class="shade"></div><div class="across cap top"><span>1,76 m</span><span>Calzado 39</span><span>Talla S</span></div>
+</section>
+
+<section class="plate tall">
+  <button class="zoom" type="button" data-i="13" style="height:100%"><img src="img/highres-25.jpg" alt="Primer plano de Lucía, labios rojos y collar de perlas" style="object-position:50% 40%"></button>
+</section>
+
+<section class="plate wide">
+  <button class="zoom" type="button" data-i="14" style="height:100%"><img src="img/img_0036.jpg" alt="Medio rostro de Lucía detrás de un abanico calado, fondo oscuro"></button>
+</section>
+
+<section id="medidas">
+  <div class="coords cap"><span>Medidas</span><span>4.7110° N, 74.0721° W</span><span>Bogotá, Colombia</span></div>
+  <div class="strip" id="strip"></div>
+</section>
+
+<section class="credits" id="contacto">
+  <p class="mark serif">Lucía Montoya</p>
+  <div class="cred cap" id="cred"></div>
+  <div class="cta">
+    <a class="btn solid cap" href="https://www.instagram.com/lucia_montoya13/" rel="noopener">Escribir por Instagram</a>
+  </div>
+</section>
+</main>
+
+<footer class="cap"><span>Lucía Montoya Tabares · Bogotá</span><a href="https://www.instagram.com/lucia_montoya13/" rel="noopener">@lucia_montoya13</a></footer>
+
+<dialog id="viewer" aria-label="Foto ampliada">
+  <div class="viewer">
+    <button class="vbtn prev" type="button" aria-label="Foto anterior">←</button>
+    <figure><img id="vimg" alt=""><figcaption id="vcap" class="cap"></figcaption></figure>
+    <button class="vbtn next" type="button" aria-label="Foto siguiente">→</button>
+  </div>
+  <button class="vbtn close" type="button" aria-label="Cerrar">✕</button>
+</dialog>
+
+<script>
+{
+/* orden del visor: 0-1 díptico, 2-11 collage, 12-14 placas, 15-18 tira */
+const P=[
+  ["highres-7","Retrato, chaqueta verde"],["highres-27","Retrato, satín y perlas"],
+  ["img_0463","Estudio, abanico y flor blanca"],["highres-17","Exteriores, fuente de piedra"],["img_0453","Estudio, seda roja"],["highres-13","Retrato, blanco y negro"],["img_0444","Estudio, luz roja"],["lowres-4","Exteriores, denim"],["img_0216","Estudio, fondo rosa"],["highres-23","Exteriores, perlas y plata"],["lowres-2","Exteriores, cuero"],["img_0212","Estudio, encaje negro"],
+  ["highres-18","Exteriores, satín rosa"],["highres-25","Retrato, perlas y labios rojos"],["img_0036","Estudio, detrás del abanico"],
+  ["lowres-32","Exteriores, patio"],["highres-24","Exteriores, perlas"],["highres-19","Exteriores, satín rosa"],["highres-30","Exteriores, cuerpo entero"]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const btn=i=>`<button class="zoom" type="button" data-i="${i}" aria-label="Ampliar: ${esc(P[i][1])}"><img src="img/${P[i][0]}.jpg" alt="Lucía: ${esc(P[i][1].toLowerCase())}" loading="lazy"></button>`;
+document.getElementById("fotos").innerHTML=P.slice(2,12).map((p,k)=>`<figure class="s${k+1}">${btn(k+2)}<span class="num ${k%3===1?"n-b":"n-r"}">(${String(k+1).padStart(2,"0")})</span></figure>`).join("");
+document.getElementById("strip").innerHTML=[15,16,17,18].map(i=>btn(i)).join("");
+const cred=[["Estatura","1,76 m"],["Busto","34A"],["Cintura","68 cm"],["Cadera","84 cm"],["Talla","S"],["Calzado","39"],["Ojos","Café oscuro"],["Pelo","Negro"],["Edad","19 años"],["Ciudad","Bogotá"],["Perfil","Editorial, moda, comercial"],["Instagram","@lucia_montoya13"]];
+document.getElementById("cred").innerHTML=cred.map(([k,v])=>`<div>${esc(k)}: <b>${esc(v)}</b></div>`).join("");
+document.querySelectorAll(".zoom:not([aria-label])").forEach(b=>b.setAttribute("aria-label","Ampliar: "+P[+b.dataset.i][1]));
+const dlg=document.getElementById("viewer"),vimg=document.getElementById("vimg"),vcap=document.getElementById("vcap");
+let cur=0;
+const show=i=>{cur=(i+P.length)%P.length;vimg.src=`img/${P[cur][0]}.jpg`;vimg.alt="Lucía: "+P[cur][1];vcap.textContent=`${P[cur][1]} · ${cur+1} / ${P.length}`};
+document.addEventListener("click",e=>{const b=e.target.closest(".zoom");if(!b)return;show(+b.dataset.i);try{dlg.showModal()}catch(err){dlg.setAttribute("open","")}});
+dlg.querySelector(".prev").addEventListener("click",()=>show(cur-1));
+dlg.querySelector(".next").addEventListener("click",()=>show(cur+1));
+dlg.querySelector(".close").addEventListener("click",()=>dlg.close());
+dlg.addEventListener("click",e=>{if(e.target===dlg||e.target.classList.contains("viewer"))dlg.close()});
+dlg.addEventListener("keydown",e=>{if(e.key==="ArrowRight")show(cur+1);if(e.key==="ArrowLeft")show(cur-1)});
+}
+</script>
+</body>
+</html>
