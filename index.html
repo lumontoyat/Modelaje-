@@ -7,7 +7,7 @@
 <meta name="claude:search" content="Book web de una modelo con maqueta editorial de campaña de moda: portada a sangre con el nombre partido a los lados del rostro y rótulos en las esquinas, banda de texto centrada, díptico, collage asimétrico de fotos numeradas, fotos a pantalla completa con frases repartidas, medidas en formato de créditos y tira de fotos. Fondo crema rosado, serif fina y rótulos en mayúsculas espaciadas.">
 <meta name="description" content="Lucía Montoya Tabares, modelo en Bogotá. Book, medidas y contacto.">
 <meta property="og:title" content="Lucía Montoya · Modelo">
-<meta property="og:image" content="img/highres-5.jpg">
+<meta property="og:image" content="highres-5.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Archivo:wdth,wght@100..125,300..600&display=swap" rel="stylesheet">
@@ -141,7 +141,7 @@ dialog::backdrop{background:#15120FF2}
 <body>
 
 <header class="hero">
-  <img src="img/highres-5.jpg" alt="Lucía sentada sobre un muro de madera bajo un techo de paja, chaqueta verde y jean">
+  <img src="highres-5.jpg" alt="Lucía sentada sobre un muro de madera bajo un techo de paja, chaqueta verde y jean">
   <a class="corner cap tl" href="#book">Lucía Montoya</a>
   <span class="corner cap tr">4.7110° N, 74.0721° W</span>
   <h1 class="name serif"><span>Lucía</span><span>Montoya</span></h1>
@@ -158,23 +158,23 @@ dialog::backdrop{background:#15120FF2}
 </section>
 
 <section class="dip" aria-label="Díptico">
-  <button class="zoom" type="button" data-i="0"><img src="img/highres-7.jpg" alt="Lucía de perfil con chaqueta verde"><span class="phrase cap p1">La mirada</span></button>
-  <button class="zoom" type="button" data-i="1"><img src="img/highres-27.jpg" alt="Retrato de Lucía con top de satín negro y perlas" style="object-position:50% 34%"><span class="phrase cap p2">Propia</span></button>
+  <button class="zoom" type="button" data-i="0"><img src="highres-7.jpg" alt="Lucía de perfil con chaqueta verde"><span class="phrase cap p1">La mirada</span></button>
+  <button class="zoom" type="button" data-i="1"><img src="highres-27.jpg" alt="Retrato de Lucía con top de satín negro y perlas" style="object-position:50% 34%"><span class="phrase cap p2">Propia</span></button>
 </section>
 
 <section class="scatter" id="fotos" aria-label="Fotos del book"></section>
 
 <section class="plate wide">
-  <button class="zoom" type="button" data-i="12" style="height:100%"><img src="img/highres-18.jpg" alt="Lucía sentada en el borde de una fuente de piedra, blusa rosa de satín" style="object-position:50% 0%"></button>
+  <button class="zoom" type="button" data-i="12" style="height:100%"><img src="highres-18.jpg" alt="Lucía sentada en el borde de una fuente de piedra, blusa rosa de satín" style="object-position:50% 0%"></button>
   <div class="shade"></div><div class="across cap top"><span>1,76 m</span><span>Calzado 39</span><span>Talla S</span></div>
 </section>
 
 <section class="plate tall">
-  <button class="zoom" type="button" data-i="13" style="height:100%"><img src="img/highres-25.jpg" alt="Primer plano de Lucía, labios rojos y collar de perlas" style="object-position:50% 40%"></button>
+  <button class="zoom" type="button" data-i="13" style="height:100%"><img src="highres-25.jpg" alt="Primer plano de Lucía, labios rojos y collar de perlas" style="object-position:50% 40%"></button>
 </section>
 
 <section class="plate wide">
-  <button class="zoom" type="button" data-i="14" style="height:100%"><img src="img/img_0036.jpg" alt="Medio rostro de Lucía detrás de un abanico calado, fondo oscuro"></button>
+  <button class="zoom" type="button" data-i="14" style="height:100%"><img src="img_0036.jpg" alt="Medio rostro de Lucía detrás de un abanico calado, fondo oscuro"></button>
 </section>
 
 <section id="medidas">
@@ -212,7 +212,7 @@ const P=[
   ["lowres-32","Exteriores, patio"],["highres-24","Exteriores, perlas"],["highres-19","Exteriores, satín rosa"],["highres-30","Exteriores, cuerpo entero"]
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const btn=i=>`<button class="zoom" type="button" data-i="${i}" aria-label="Ampliar: ${esc(P[i][1])}"><img src="img/${P[i][0]}.jpg" alt="Lucía: ${esc(P[i][1].toLowerCase())}" loading="lazy"></button>`;
+const btn=i=>`<button class="zoom" type="button" data-i="${i}" aria-label="Ampliar: ${esc(P[i][1])}"><img src="${P[i][0]}.jpg" alt="Lucía: ${esc(P[i][1].toLowerCase())}" loading="lazy"></button>`;
 document.getElementById("fotos").innerHTML=P.slice(2,12).map((p,k)=>`<figure class="s${k+1}">${btn(k+2)}<span class="num ${k%3===1?"n-b":"n-r"}">(${String(k+1).padStart(2,"0")})</span></figure>`).join("");
 document.getElementById("strip").innerHTML=[15,16,17,18].map(i=>btn(i)).join("");
 const cred=[["Estatura","1,76 m"],["Busto","34A"],["Cintura","68 cm"],["Cadera","84 cm"],["Talla","S"],["Calzado","39"],["Ojos","Café oscuro"],["Pelo","Negro"],["Edad","19 años"],["Ciudad","Bogotá"],["Perfil","Editorial, moda, comercial"],["Instagram","@lucia_montoya13"]];
@@ -220,7 +220,7 @@ document.getElementById("cred").innerHTML=cred.map(([k,v])=>`<div>${esc(k)}: <b>
 document.querySelectorAll(".zoom:not([aria-label])").forEach(b=>b.setAttribute("aria-label","Ampliar: "+P[+b.dataset.i][1]));
 const dlg=document.getElementById("viewer"),vimg=document.getElementById("vimg"),vcap=document.getElementById("vcap");
 let cur=0;
-const show=i=>{cur=(i+P.length)%P.length;vimg.src=`img/${P[cur][0]}.jpg`;vimg.alt="Lucía: "+P[cur][1];vcap.textContent=`${P[cur][1]} · ${cur+1} / ${P.length}`};
+const show=i=>{cur=(i+P.length)%P.length;vimg.src=`${P[cur][0]}.jpg`;vimg.alt="Lucía: "+P[cur][1];vcap.textContent=`${P[cur][1]} · ${cur+1} / ${P.length}`};
 document.addEventListener("click",e=>{const b=e.target.closest(".zoom");if(!b)return;show(+b.dataset.i);try{dlg.showModal()}catch(err){dlg.setAttribute("open","")}});
 dlg.querySelector(".prev").addEventListener("click",()=>show(cur-1));
 dlg.querySelector(".next").addEventListener("click",()=>show(cur+1));
